@@ -15,3 +15,5 @@ To run the minimizer, go to `DESCBiasChallenge/likelihood` and do
 `--path2output /path/to/cobaya_out/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]}/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]} `
 `--bias_model ${PT_model} --k_max ${kmax_arr[$((SLURM_ARRAY_TASK_ID))]} --fit_params Omega_c sigma8 cllike_cl6_b1 cllike_cl6_b1p `
                 `cllike_cl6_b2 cllike_cl6_bs --bins cl6 sh5 --probes cl6 sh5 sh5 sh5`
+
+If you would like to add new bias models, you might need to adapt the code after `# Set model` and `# Set bias parameter types used in each model`.
