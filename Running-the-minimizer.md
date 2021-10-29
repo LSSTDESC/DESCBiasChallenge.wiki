@@ -11,7 +11,7 @@ To run the minimizer, go to `DESCBiasChallenge/likelihood` and do
 `kmax_tag = ("0p05" "0p1" "0p15" "0p2" "0p25" "0p3" "0p35" "0p4")`
 
 
-`python kmax_test/kmax_test.py --path2defaultconfig kmax_test/kmax_abacus.yml --path2data /path/to/abacus_red_abacus.fits \`
-`--path2output /path/to/cobaya_out/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]}/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]} \`
-`--bias_model ${PT_model} --k_max ${kmax_arr[$((SLURM_ARRAY_TASK_ID))]} --fit_params Omega_c sigma8 cllike_cl6_b1 cllike_cl6_b1p \`
+`python kmax_test/kmax_test.py --path2defaultconfig kmax_test/kmax_abacus.yml --path2data /path/to/abacus_red_abacus.fits `
+`--path2output /path/to/cobaya_out/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]}/${input}_bin=${bin}_PT=${PT_model}_param=s8-Oc_kmax=${kmax_tag[$((SLURM_ARRAY_TASK_ID))]} `
+`--bias_model ${PT_model} --k_max ${kmax_arr[$((SLURM_ARRAY_TASK_ID))]} --fit_params Omega_c sigma8 cllike_cl6_b1 cllike_cl6_b1p `
                 `cllike_cl6_b2 cllike_cl6_bs --bins cl6 sh5 --probes cl6 sh5 sh5 sh5`
